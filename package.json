@@ -1,0 +1,15 @@
+{
+  "name": "spirit-seven-game",
+  "version": "1.0.0",
+  "description": "惊魂七 - 多人联机卡牌游戏",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "spirit-seven-game": "file:"
+  }
+}
